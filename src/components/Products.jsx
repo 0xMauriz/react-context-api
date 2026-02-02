@@ -1,5 +1,4 @@
 import CreateCardList from "./CreateCardList"
-import Navbar from "./Navbar"
 
 function Products() {
 

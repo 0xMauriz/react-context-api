@@ -4,7 +4,8 @@ import './App.css'
 import WhoAreWe from "./components/WhoAreWe.jsx";
 import Products from "./components/Products.jsx";
 import ProductDetails from "./components/ProductDetails.jsx"
-import GeneralLayout from "./components/GeneralLayout.jsx";
+import GeneralLayout from "./components/GeneralLayout.jsx"
+import { BudgetModeProvider } from "./context/BudgetContext.jsx"
 
 function App() {
   return (

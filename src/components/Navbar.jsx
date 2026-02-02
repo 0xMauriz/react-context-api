@@ -1,6 +1,12 @@
 import { NavLink } from "react-router-dom"
+import { BudgetModeProvider, useBudgetMode } from "../context/BudgetContext.jsx"
 
 function Navbar() {
+
+    const context = useBudgetMode();
+    console.log(context);
+
+    const { budgetMode, setBudgetMode } = useBudgetMode()
 
     return (
         <><nav className="navbar navbar-expand-lg bg-body-secondary w-100 h-10">
@@ -19,7 +25,10 @@ function Navbar() {
                             <NavLink to="/whoarewe">Who are we?</NavLink>
                         </li>
                         <li className="nav-item">
-                            <input type="checkbox" /><span className="mx-2">Budget mode</span>
+                            <label className="flex items-center cursor-pointer">
+                                <input type="checkbox" checked={budgetMode} onChange={e => setBudgetMode(e.target.checked)} />
+                                <span className="mx-2">Budget mode</span>
+                            </label>
                         </li>
                     </ul>
                 </div>
